@@ -291,9 +291,9 @@
     document.querySelectorAll('[data-lightbox]').forEach(function (el) {
       if (el.dataset.lbBound) return;
       el.dataset.lbBound = '1';
-      el.addEventListener('click', function () { openLightbox(el.dataset.lightbox); });
+      el.addEventListener('click', function () { var src = (state.theme === 'light' && el.dataset.lightboxLight) ? el.dataset.lightboxLight : el.dataset.lightbox; openLightbox(src); });
       el.addEventListener('keydown', function (e) {
-        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(el.dataset.lightbox); }
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); var src = (state.theme === 'light' && el.dataset.lightboxLight) ? el.dataset.lightboxLight : el.dataset.lightbox; openLightbox(src); }
       });
     });
   }
