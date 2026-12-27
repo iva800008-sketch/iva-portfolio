@@ -1,6 +1,6 @@
 /* Add one record to IVA_CERTIFICATES to add a future certificate. */
 (function () {
-  var IVA_CERTIFICATES = [
+  var IVA_CERTIFICATES = window.IVA_CERTIFICATES = [
     {
       id: 'buildclub-n8n-lovable-linkedin-lead-scraper',
       image: 'assets/img/cert-n8n-lovable-linkedin-lead-scraper.jpg',
