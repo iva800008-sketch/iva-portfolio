@@ -229,6 +229,50 @@
         tr: '22 Haziran 2026'
       },
       number: '956-220626'
+    },
+    {
+      id: 'buildclub-ai-smart-kitchen',
+      image: 'assets/img/cert-ai-smart-kitchen.jpg',
+      width: 1280,
+      height: 807,
+      title: 'Build your own AI powered smart kitchen + recipe assistant',
+      subtitle: {
+        ru: 'Курс среднего уровня',
+        en: 'Intermediate Course',
+        tr: 'Orta seviye kursu'
+      },
+      issuer: {
+        ru: 'Build Club',
+        en: 'Build Club',
+        tr: 'Build Club'
+      },
+      date: {
+        ru: '14 ноября 2026',
+        en: '14 November 2026',
+        tr: '14 Kasım 2026'
+      }
+    },
+    {
+      id: 'buildclub-ai-financial-advisor',
+      image: 'assets/img/cert-ai-financial-advisor.jpg',
+      width: 1280,
+      height: 807,
+      title: 'Build a Personalised AI Financial Advisor',
+      subtitle: {
+        ru: 'Курс для начинающих',
+        en: 'Beginner Course',
+        tr: 'Başlangıç kursu'
+      },
+      issuer: {
+        ru: 'Build Club',
+        en: 'Build Club',
+        tr: 'Build Club'
+      },
+      date: {
+        ru: '13 ноября 2026',
+        en: '13 November 2026',
+        tr: '13 Kasım 2026'
+      }
     }
   ];
 

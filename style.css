@@ -51,6 +51,14 @@
   --rim-shadow-hover: 0 24px 60px rgba(23, 41, 73, 0.22), 0 0 28px rgba(45, 215, 193, 0.34);
 }
 
+:root[data-theme="dark"] .logo-light { display: none !important; }
+:root[data-theme="light"] .logo-dark { display: none !important; }
+:root[data-theme="light"] .brand-rim .rim-inner,
+:root[data-theme="light"] .hero-emblem .rim-inner,
+:root[data-theme="light"] .cta-emblem .rim-inner {
+  background: #f6f3eb !important;
+}
+
 @keyframes rimOrbit {
   0% { transform: rotate(0deg); }
   100% { transform: rotate(360deg); }
