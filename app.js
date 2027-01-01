@@ -2,7 +2,7 @@
 (function () {
   var DICT = {
     ru: {
-      nav_cases: 'Кейсы', nav_audit: 'Аудит и цены', nav_services: 'Услуги', nav_process: 'Процесс', nav_certs: 'Сертификаты',
+      nav_cases: 'Кейсы', nav_audit: 'Аудит и цены', nav_visibility: 'Поиск, ИИ и карты', nav_services: 'Услуги', nav_process: 'Процесс', nav_certs: 'Сертификаты',
       theme_light: 'Светлая', theme_dark: 'Тёмная',
       hero_h1: 'Цифровые системы, которые <em>берут на себя рутину</em>',
       hero_lead: 'Проектируем не просто сайты и ботов, а управляемые ИИ-системы: автоматизируем заявки, каталоги, аналитику и продажи в единой архитектуре.',
@@ -54,6 +54,21 @@
       t3_p2: 'Анализ поведения посетителей и тепловые карты кликов.',
       t3_p3: 'Повторный прогон краулера и финальная приёмка.',
       tier_cta: 'Заказать тариф →',
+      vis_eyebrow: 'НОВОЕ НАПРАВЛЕНИЕ · SEO · GEO · КАРТЫ',
+      vis_h2: 'Вывод бизнеса в <em>поиск, ИИ и карты</em>',
+      vis_sub: 'Настраиваем сайт и профили компании так, чтобы клиенты находили вас в Google, Яндексе, на картах и в ответах нейросетей (ChatGPT, Алиса AI, Copilot) — с первого запроса и без лишних трат на рекламу.',
+      v1_lbl: '01 · СТАРТ', v1_time: '2–3 дня', v1_name: 'Поиск и карты: База',
+      v1_p1: 'Подключаем и подтверждаем сайт в Google, Яндексе и Bing (источник для ChatGPT).',
+      v1_p2: 'Оформляем и связываем карточки компании на Google Картах, Яндекс Картах и Apple Maps.',
+      v1_p3: 'Наводим порядок в заголовках, контактах, графике и превью ссылки для мессенджеров.',
+      v2_lbl: '02 · ПОПУЛЯРНЫЙ', v2_time: '3–5 дней', v2_name: 'Видимость в ИИ и ускорение',
+      v2_p1: 'Готовим сайт так, чтобы его понимали и рекомендовали нейросети (ChatGPT, Алиса AI, Perplexity).',
+      v2_p2: 'Устраняем ошибки индексации, ускоряем тяжёлые страницы и выстраиваем чистую структуру.',
+      v2_p3: 'Связываем сайт, соцсети, маркетплейсы и карты в единый узнаваемый бренд.',
+      v3_lbl: '03 · ПОД КЛЮЧ', v3_time: '5–7 дней', v3_name: 'Полный пакет: Поиск + ИИ + Карты',
+      v3_p1: 'Всё из пакетов №1 и №2 + полная упаковка карточек (логотип, обложки, студийные фото).',
+      v3_p2: 'Настраиваем мгновенное уведомление поисковиков о новых страницах и товарах.',
+      v3_p3: 'Передаём готовое досье со всеми кабинетами, срезом позиций и планом дальнейшего роста.',
       sv_eyebrow: 'УСЛУГИ', sv_h2: 'Что ещё мы <em>создаём</em>',
       sv1_t: 'Telegram-боты', sv1_p: 'Приём заявок, квалификация, ответы на вопросы, передача лидов менеджеру и связь с CRM.',
       sv2_t: 'Telegram Mini Apps', sv2_p: 'Магазины, каталоги, запись и кабинеты прямо внутри Telegram без скачивания приложений.',
@@ -74,7 +89,7 @@
       cta_p: 'Начните с экспресс-аудита: покажем, где теряются клиенты и как автоматизировать рутину.',
     },
     en: {
-      nav_cases: 'Cases', nav_audit: 'Audit & Pricing', nav_services: 'Services', nav_process: 'Process', nav_certs: 'Certificates',
+      nav_cases: 'Cases', nav_audit: 'Audit & Pricing', nav_visibility: 'Search, AI & Maps', nav_services: 'Services', nav_process: 'Process', nav_certs: 'Certificates',
       theme_light: 'Light', theme_dark: 'Dark',
       hero_h1: 'Digital systems that <em>take over the routine</em>',
       hero_lead: 'We build more than websites and bots — we engineer controlled AI systems that turn leads, catalogs, analytics, and sales into one clear machine.',
@@ -126,6 +141,21 @@
       t3_p2: 'Visitor behavior analysis and click heatmaps.',
       t3_p3: 'Re-crawl verification and final QA sign-off.',
       tier_cta: 'Request Package →',
+      vis_eyebrow: 'NEW SERVICE · SEO · GEO · MAPS',
+      vis_h2: 'Get found in <em>search, AI & maps</em>',
+      vis_sub: 'We set up your website and business profiles so customers discover you in Google, Yandex, Maps, and AI answers (ChatGPT, Alice AI, Copilot) — cleanly from day one without wasted ad spend.',
+      v1_lbl: '01 · START', v1_time: '2–3 days', v1_name: 'Search & Maps: Base',
+      v1_p1: 'Verify and connect your domain to Google, Yandex, and Bing (powering ChatGPT Search).',
+      v1_p2: 'Set up and link your business cards on Google Maps, Yandex Maps, and Apple Maps.',
+      v1_p3: 'Clean up page titles, contacts, opening hours, and rich messenger link previews.',
+      v2_lbl: '02 · POPULAR', v2_time: '3–5 days', v2_name: 'AI Visibility & Speed',
+      v2_p1: 'Structure your site so AI assistants (ChatGPT, Alice AI, Perplexity) understand and recommend you.',
+      v2_p2: 'Remove indexing blockers, speed up heavy pages, and build a clean site hierarchy.',
+      v2_p3: 'Connect your website, social media, marketplaces, and maps into one trusted brand.',
+      v3_lbl: '03 · TURNKEY', v3_time: '5–7 days', v3_name: 'Full Package: Search + AI + Maps',
+      v3_p1: 'Everything in #1 and #2 plus branded map packaging (logo, covers, studio product photos).',
+      v3_p2: 'Enable instant search notifications whenever new pages or products go live.',
+      v3_p3: 'Deliver a complete dossier with every account, live ranking baseline, and growth plan.',
       sv_eyebrow: 'SERVICES', sv_h2: 'What else we <em>build</em>',
       sv1_t: 'Telegram Bots', sv1_p: 'Lead capture, qualification, FAQ handling, manager handoff, and CRM sync.',
       sv2_t: 'Telegram Mini Apps', sv2_p: 'Stores, catalogs, bookings, and portals inside Telegram with zero downloads.',
@@ -146,7 +176,7 @@
       cta_p: 'Start with an express audit: see where leads drop off and what to automate first.',
     },
     tr: {
-      nav_cases: 'Projeler', nav_audit: 'Denetim & Fiyat', nav_services: 'Hizmetler', nav_process: 'Süreç', nav_certs: 'Sertifikalar',
+      nav_cases: 'Projeler', nav_audit: 'Denetim & Fiyat', nav_visibility: 'Arama, AI & Harita', nav_services: 'Hizmetler', nav_process: 'Süreç', nav_certs: 'Sertifikalar',
       theme_light: 'Açık', theme_dark: 'Koyu',
       hero_h1: 'Rutini devralan <em>dijital sistemler</em>',
       hero_lead: 'Sadece web sitesi veya bot değil — talepleri, katalogları, analitiği ve satışları tek çatı altında yöneten yapay zekâ sistemleri kuruyoruz.',
@@ -198,6 +228,21 @@
       t3_p2: 'Ziyaretçi davranışı analizi ve tıklama ısı haritaları.',
       t3_p3: 'Tekrar tarama ve nihai kalite onayı.',
       tier_cta: 'Paketi Seç →',
+      vis_eyebrow: 'YENİ HİZMET · SEO · GEO · HARİTA',
+      vis_h2: 'Arama, yapay zekâ ve <em>haritalarda görünürlük</em>',
+      vis_sub: 'Müşterilerin sizi Google, Yandex, haritalar ve yapay zekâ yanıtlarında (ChatGPT, Alice AI, Copilot) ilk aramada bulması için sitenizi ve işletme profillerinizi eksiksiz kuruyoruz.',
+      v1_lbl: '01 · BAŞLANGIÇ', v1_time: '2–3 gün', v1_name: 'Arama & Harita: Temel',
+      v1_p1: 'Sitenizi Google, Yandex ve Bing (ChatGPT kaynağı) panellerine bağlayıp doğrularız.',
+      v1_p2: 'Google Haritalar, Yandex Haritalar ve Apple Maps işletme kartlarınızı düzenleriz.',
+      v1_p3: 'Başlık, iletişim, çalışma saatleri ve mesajlaşma link önizlemelerini düzenleriz.',
+      v2_lbl: '02 · POPÜLER', v2_time: '3–5 gün', v2_name: 'AI Görünürlük & Hız',
+      v2_p1: 'Sitenizi yapay zekâ asistanlarının (ChatGPT, Alice AI, Perplexity) önermesi için hazırlarız.',
+      v2_p2: 'İndeksleme hatalarını giderir, ağır sayfaları hızlandırır ve net bir yapı kurarız.',
+      v2_p3: 'Web sitenizi, sosyal medya hesaplarınızı ve haritaları tek bir güvenilir markada bağlarız.',
+      v3_lbl: '03 · ANAHTAR TESLİM', v3_time: '5–7 gün', v3_name: 'Tam Paket: Arama + AI + Harita',
+      v3_p1: 'Paket #1 ve #2 + tüm kartvizit görsel paketi (logo, kapak, stüdyo ürün fotoğrafları).',
+      v3_p2: 'Yeni sayfa ve ürünlerin arama motorlarına anında bildirilmesini aktif ederiz.',
+      v3_p3: 'Tüm hesaplar, canlı sıralama özeti ve büyüme planıyla hazır dokümantasyon teslim ederiz.',
       sv_eyebrow: 'HİZMETLER', sv_h2: 'Başka neler <em>geliştiriyoruz</em>',
       sv1_t: 'Telegram Botları', sv1_p: 'Talep toplama, ön eleme, SSS yanıtları ve CRM aktarımı.',
       sv2_t: 'Telegram Mini Apps', sv2_p: 'İndirme gerektirmeyen mağaza, katalog, randevu ve müşteri panelleri.',
@@ -252,6 +297,7 @@
       '</article>';
     }).join('');
     bindLightbox();
+    bindRimTilt();
   }
 
   function applyLang(lang) {
@@ -298,6 +344,37 @@
     });
   }
 
+  function bindRimTilt() {
+    if (!window.matchMedia || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.querySelectorAll('.rim-frame:not(.brand-rim)').forEach(function (card) {
+      if (card.dataset.tiltBound) return;
+      card.dataset.tiltBound = '1';
+      card.addEventListener('pointermove', function (e) {
+        var r = card.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        var px = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+        var py = Math.min(1, Math.max(0, (e.clientY - r.top) / r.height));
+        var tiltY = (px - 0.5) * 14;
+        var tiltX = (0.5 - py) * 12;
+        card.style.setProperty('--tilt-x', tiltX.toFixed(2) + 'deg');
+        card.style.setProperty('--tilt-y', tiltY.toFixed(2) + 'deg');
+        card.style.setProperty('--glare-x', (px * 100).toFixed(1) + '%');
+        card.style.setProperty('--glare-y', (py * 100).toFixed(1) + '%');
+        card.classList.add('is-tilting');
+      });
+      function reset() {
+        card.style.setProperty('--tilt-x', '0deg');
+        card.style.setProperty('--tilt-y', '0deg');
+        card.style.setProperty('--glare-x', '50%');
+        card.style.setProperty('--glare-y', '50%');
+        card.classList.remove('is-tilting');
+      }
+      card.addEventListener('pointerleave', reset);
+      card.addEventListener('pointercancel', reset);
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.lang-btn').forEach(function (btn) {
       btn.addEventListener('click', function () { applyLang(btn.dataset.lang); });
@@ -313,6 +390,7 @@
     if (lbc) lbc.addEventListener('click', closeLightbox);
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLightbox(); });
     bindLightbox();
+    bindRimTilt();
     applyLang(state.lang);
   });
 })();
