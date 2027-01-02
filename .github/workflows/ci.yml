@@ -1,0 +1,71 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check JS syntax
+        run: |
+          node --check app.js
+          node --check certificates.js
+      - name: Verify required files, vercel.json, canonical URL, and assets
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+
+            const required = [
+              "index.html",
+              "style.css",
+              "app.js",
+              "certificates.js",
+              "robots.txt",
+              "sitemap.xml",
+              "vercel.json",
+            ];
+            for (const file of required) {
+              if (!fs.existsSync(file)) {
+                console.error("Missing required file:", file);
+                process.exit(1);
+              }
+            }
+
+            JSON.parse(fs.readFileSync("vercel.json", "utf8"));
+
+            const indexHtml = fs.readFileSync("index.html", "utf8");
+            const canonicalOk = /<link\s+[^>]*rel=["\x27]canonical["\x27][^>]*href=["\x27]https:\/\/ivalab\.app\/["\x27]/i.test(indexHtml);
+            if (!canonicalOk) {
+              console.error("Canonical link https://ivalab.app/ missing in index.html");
+              process.exit(1);
+            }
+
+            const sources = [
+              indexHtml,
+              fs.readFileSync("certificates.js", "utf8"),
+            ];
+            const refs = new Set();
+            for (const src of sources) {
+              for (const m of src.matchAll(/assets\/[A-Za-z0-9_./-]+/g)) {
+                refs.add(m[0]);
+              }
+            }
+            const missing = [];
+            for (const ref of refs) {
+              if (!fs.existsSync(path.join(process.cwd(), ref))) {
+                missing.push(ref);
+              }
+            }
+            if (missing.length > 0) {
+              console.error("Missing asset files:", missing.join(", "));
+              process.exit(1);
+            }
+            console.log("OK:", required.length, "required files,", refs.size, "asset references verified");
+          '
