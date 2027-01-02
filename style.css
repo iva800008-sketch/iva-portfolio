@@ -108,8 +108,6 @@ a { color: inherit; }
   --tilt-y: 0deg;
   --tilt-lift: 0px;
   --tilt-scale: 1;
-  --glare-x: 50%;
-  --glare-y: 50%;
   position: relative;
   display: block;
   padding: 1.5px;
@@ -161,29 +159,45 @@ a { color: inherit; }
   background: #0c0c0c;
   display: block;
 }
+@keyframes rimGlintSweep {
+  0%   { transform: translateX(-64%) skewX(-16deg); opacity: 0; }
+  14%  { opacity: 1; }
+  86%  { opacity: 1; }
+  100% { transform: translateX(64%) skewX(-16deg); opacity: 0; }
+}
 .rim-inner::after {
   content: "";
   position: absolute;
-  inset: 0;
+  inset: -14% -65%;
   z-index: 2;
   pointer-events: none;
   opacity: 0;
-  transition: opacity 260ms ease;
-  background: radial-gradient(
-    circle 240px at var(--glare-x) var(--glare-y),
-    rgba(246, 230, 193, 0.24),
-    transparent 68%
+  transform: translateX(-64%) skewX(-16deg);
+  background: linear-gradient(
+    112deg,
+    transparent 34%,
+    rgba(226, 200, 143, 0.10) 44%,
+    rgba(255, 246, 224, 0.34) 50%,
+    rgba(226, 200, 143, 0.10) 56%,
+    transparent 66%
   );
 }
 :root[data-theme="light"] .rim-inner::after {
-  background: radial-gradient(
-    circle 240px at var(--glare-x) var(--glare-y),
-    rgba(45, 215, 193, 0.26),
-    transparent 68%
+  background: linear-gradient(
+    112deg,
+    transparent 34%,
+    rgba(45, 215, 193, 0.12) 44%,
+    rgba(195, 255, 246, 0.36) 50%,
+    rgba(45, 215, 193, 0.12) 56%,
+    transparent 66%
   );
 }
-.rim-frame.is-tilting .rim-inner::after {
-  opacity: 1;
+@media (hover: hover) and (pointer: fine) {
+  .rim-frame:not(.brand-rim):hover .rim-inner::after,
+  .rim-frame:not(.brand-rim):focus-visible .rim-inner::after {
+    opacity: 1;
+    animation: rimGlintSweep 0.78s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
 }
 .rim-inner img {
   width: 100%;
@@ -979,7 +993,6 @@ img { max-width: 100%; height: auto; }
   .rim-frame {
     transform: none !important;
   }
-  .rim-frame.is-tilting .rim-inner::after,
   .rim-inner::after {
     display: none !important;
   }

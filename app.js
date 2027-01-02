@@ -359,15 +359,11 @@
         var tiltX = (0.5 - py) * 12;
         card.style.setProperty('--tilt-x', tiltX.toFixed(2) + 'deg');
         card.style.setProperty('--tilt-y', tiltY.toFixed(2) + 'deg');
-        card.style.setProperty('--glare-x', (px * 100).toFixed(1) + '%');
-        card.style.setProperty('--glare-y', (py * 100).toFixed(1) + '%');
         card.classList.add('is-tilting');
       });
       function reset() {
         card.style.setProperty('--tilt-x', '0deg');
         card.style.setProperty('--tilt-y', '0deg');
-        card.style.setProperty('--glare-x', '50%');
-        card.style.setProperty('--glare-y', '50%');
         card.classList.remove('is-tilting');
       }
       card.addEventListener('pointerleave', reset);
