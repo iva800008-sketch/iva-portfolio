@@ -16,7 +16,7 @@ jobs:
         run: |
           node --check app.js
           node --check certificates.js
-      - name: Verify required files, vercel.json, canonical URL, and assets
+      - name: Verify required files, vercel.json, JSON-LD, SSR fallback, and assets
         run: |
           node -e '
             const fs = require("node:fs");
@@ -24,12 +24,15 @@ jobs:
 
             const required = [
               "index.html",
+              "privacy.html",
+              "404.html",
               "style.css",
               "app.js",
               "certificates.js",
               "robots.txt",
               "sitemap.xml",
               "vercel.json",
+              ".well-known/security.txt",
             ];
             for (const file of required) {
               if (!fs.existsSync(file)) {
@@ -47,8 +50,39 @@ jobs:
               process.exit(1);
             }
 
+            const ldMatch = indexHtml.match(/<script\s+type=["\x27]application\/ld\+json["\x27]>([\s\S]*?)<\/script>/i);
+            if (!ldMatch) {
+              console.error("Missing JSON-LD block in index.html");
+              process.exit(1);
+            }
+            const ld = JSON.parse(ldMatch[1]);
+            if (ld["@type"] !== "Organization" || ld.url !== "https://ivalab.app/") {
+              console.error("Unexpected JSON-LD Organization metadata");
+              process.exit(1);
+            }
+
+            const emptyI18n = [];
+            for (const m of indexHtml.matchAll(/data-i18n(?:-html)?=["\x27]([^"\x27]+)["\x27][^>]*>([\s\S]*?)<\//g)) {
+              const inner = m[2].replace(/<[^>]+>/g, "").trim();
+              if (!inner) emptyI18n.push(m[1]);
+            }
+            if (emptyI18n.length > 0) {
+              console.error("Empty data-i18n nodes in index.html:", emptyI18n.join(", "));
+              process.exit(1);
+            }
+
+            const certCount = (indexHtml.match(/<article\s+class=["\x27]cert-card["\x27]>/g) || []).length;
+            if (certCount !== 12) {
+              console.error("Expected 12 static cert-card elements, got:", certCount);
+              process.exit(1);
+            }
+
             const sources = [
               indexHtml,
+              fs.readFileSync("privacy.html", "utf8"),
+              fs.readFileSync("404.html", "utf8"),
+              fs.readFileSync("style.css", "utf8"),
+              fs.readFileSync("app.js", "utf8"),
               fs.readFileSync("certificates.js", "utf8"),
             ];
             const refs = new Set();
@@ -67,5 +101,5 @@ jobs:
               console.error("Missing asset files:", missing.join(", "));
               process.exit(1);
             }
-            console.log("OK:", required.length, "required files,", refs.size, "asset references verified");
+            console.log("OK:", required.length, "files,", certCount, "SSR certs,", refs.size, "assets verified, 0 empty i18n nodes");
           '

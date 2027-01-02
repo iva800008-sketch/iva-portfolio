@@ -3,22 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IVA — AI Engineering &amp; Automation</title>
-<meta name="description" content="IVA проектирует управляемые ИИ-системы: B2B-платформы, Telegram-боты, Mini Apps, ИИ-агенты и технический аудит сайтов.">
+<title>IVA — ИИ-инженерия, автоматизация и технический аудит сайтов</title>
+<meta name="description" content="IVA проектирует управляемые ИИ-системы: B2B-платформы, Telegram-боты, Mini Apps, технический аудит сайтов и настройку поисковой и AI-читаемости.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://ivalab.app/">
 <meta name="theme-color" content="#0c0c0c">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="IVA">
 <meta property="og:url" content="https://ivalab.app/">
-<meta property="og:title" content="IVA — AI Engineering &amp; Automation">
-<meta property="og:description" content="Portfolio · B2B Platforms · Telegram Mini Apps · AI Agents · Website Audits">
+<meta property="og:title" content="IVA — ИИ-инженерия, автоматизация и аудит сайтов">
+<meta property="og:description" content="Управляемые ИИ-системы, B2B-платформы, Telegram Mini Apps, технический аудит сайтов и настройка поисковой видимости.">
 <meta property="og:image" content="https://ivalab.app/assets/img/logo_512.png">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IVA — ИИ-инженерия, автоматизация и аудит сайтов">
+<meta name="twitter:description" content="Управляемые ИИ-системы, B2B-платформы, Telegram Mini Apps и технический аудит сайтов.">
 <meta name="twitter:image" content="https://ivalab.app/assets/img/logo_512.png">
 <link rel="icon" type="image/png" href="assets/img/logo_64.png">
 <link rel="apple-touch-icon" href="assets/img/logo_180.png">
-<link rel="stylesheet" href="style.css?v=20270102a">
+<link rel="stylesheet" href="style.css?v=20270102b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "IVA",
+  "alternateName": ["I.V.A", "IVA Lab"],
+  "url": "https://ivalab.app/",
+  "logo": "https://ivalab.app/assets/img/logo_512.png",
+  "description": "Проектирование управляемых ИИ-систем, B2B-платформ, Telegram-ботов, Mini Apps и технического аудита сайтов.",
+  "sameAs": [
+    "https://t.me/iva7lver",
+    "https://t.me/I_V_A_A_V_I",
+    "https://t.me/ivavit_bot"
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -33,7 +52,7 @@
     <span class="brand-word">I.V.<em>A</em></span>
   </a>
 
-  <nav class="nav-links" aria-label="Primary">
+  <nav class="nav-links" aria-label="Основная навигация">
     <a href="#audit" data-i18n="nav_audit">Аудит и цены</a>
     <a href="#visibility" data-i18n="nav_visibility">Поиск, ИИ и карты</a>
     <a href="#cases" data-i18n="nav_cases">Кейсы</a>
@@ -43,16 +62,28 @@
   </nav>
 
   <div class="nav-controls">
-    <div class="lang-group" role="group" aria-label="Language">
-      <button type="button" class="lang-btn is-active" data-lang="ru">RU</button>
-      <button type="button" class="lang-btn" data-lang="en">EN</button>
-      <button type="button" class="lang-btn" data-lang="tr">TR</button>
+    <div class="lang-group" role="group" aria-label="Выбор языка">
+      <button type="button" class="lang-btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
     </div>
-    <button type="button" class="text-btn text-btn--accent" id="themeBtn">
-      <span>◐</span> <span class="hide-sm" id="themeLabel">Светлая</span>
+    <button type="button" class="text-btn text-btn--accent" id="themeBtn" aria-label="Включить светлую тему" aria-pressed="false">
+      <span aria-hidden="true">◐</span> <span class="hide-sm" id="themeLabel">Светлая</span>
+    </button>
+    <button type="button" class="text-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="Открыть меню навигации">
+      <span class="menu-btn-icon" aria-hidden="true">☰</span> <span class="hide-sm" data-i18n="menu_label">Меню</span>
     </button>
   </div>
 </header>
+
+<nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация" hidden>
+  <a href="#audit" data-i18n="nav_audit">Аудит и цены</a>
+  <a href="#visibility" data-i18n="nav_visibility">Поиск, ИИ и карты</a>
+  <a href="#cases" data-i18n="nav_cases">Кейсы</a>
+  <a href="#services" data-i18n="nav_services">Услуги</a>
+  <a href="#process" data-i18n="nav_process">Процесс</a>
+  <a href="#certificates" data-i18n="nav_certs">Сертификаты</a>
+</nav>
 
 <main id="top" class="wrap">
 
@@ -62,11 +93,11 @@
       <div>
         <p class="eyebrow">IVA · AI ENGINEERING &amp; AUTOMATION</p>
         <h1 data-i18n-html="hero_h1">Цифровые системы, которые <em>берут на себя рутину</em></h1>
-        <p class="lead" data-i18n="hero_lead"></p>
+        <p class="lead" data-i18n="hero_lead">Проектируем не просто сайты и ботов, а управляемые ИИ-системы: автоматизируем заявки, каталоги, аналитику и продажи в единой архитектуре.</p>
         <div class="hero-actions">
-          <a class="action-link action-link--primary" href="#audit" data-i18n="btn_audit"></a>
-          <a class="action-link" href="https://t.me/iva7lver" target="_blank" rel="noopener" data-i18n="btn_write"></a>
-          <a class="action-link" href="#cases" data-i18n="btn_cases"></a>
+          <a class="action-link action-link--primary" href="#audit" data-i18n="btn_audit">Заказать аудит →</a>
+          <a class="action-link" href="https://t.me/iva7lver" target="_blank" rel="noopener noreferrer" data-i18n-html="btn_write">Написать <span class="handle-exact">@iva7lver</span></a>
+          <a class="action-link" href="#cases" data-i18n="btn_cases">Смотреть кейсы</a>
         </div>
       </div>
 
@@ -83,160 +114,162 @@
 
   <!-- PRINCIPLE -->
   <section class="section">
-    <p class="quote" data-i18n-html="quote"></p>
+    <p class="quote" data-i18n-html="quote">Не хаотичные «умные чат-боты», а <em>управляемые ИИ-системы</em>: с понятной задачей, чёткими правилами, контролем результата и интеграцией в реальные процессы.</p>
   </section>
 
-  <!-- MOVED UP: TECHNICAL & CONVERSION WEBSITE AUDIT + PRICING -->
+  <!-- TECHNICAL & CONVERSION WEBSITE AUDIT + PRICING -->
   <section id="audit" class="section">
-    <p class="eyebrow" data-i18n="audit_eyebrow"></p>
-    <h2 data-i18n-html="audit_h2"></h2>
-    <p class="muted" data-i18n="audit_sub"></p>
+    <p class="eyebrow" data-i18n="audit_eyebrow">АУДИТ САЙТОВ · РФ И ТУРЦИЯ</p>
+    <h2 data-i18n-html="audit_h2">Технический и конверсионный <em>аудит сайтов</em></h2>
+    <p class="muted" data-i18n="audit_sub">Журнальный PDF-разбор «на языке собственника» с реальными ошибками в каталоге, карточках, формах и скорости — вместо сухих автоотчётов.</p>
 
     <div class="tier-grid">
       <div class="tier-col">
         <div class="tier-head">
-          <span class="tier-label" data-i18n="t1_lbl"></span>
-          <span class="tier-time" data-i18n="t1_time"></span>
+          <span class="tier-label" data-i18n="t1_lbl">01 · ВХОДНОЙ</span>
+          <span class="tier-time" data-i18n="t1_time">1 день</span>
         </div>
-        <h3 data-i18n="t1_name"></h3>
+        <h3 data-i18n="t1_name">Экспресс-разбор</h3>
         <div class="tier-price">$80–$150</div>
         <ul>
-          <li data-i18n="t1_p1"></li>
-          <li data-i18n="t1_p2"></li>
-          <li data-i18n="t1_p3"></li>
+          <li data-i18n="t1_p1">Главная + 1–2 ключевые страницы и формы заявок.</li>
+          <li data-i18n="t1_p2">Проверка скорости загрузки и мобильной версии.</li>
+          <li data-i18n="t1_p3">PDF-отчёт (3–4 стр.) с топ-5 рисками и приоритетами.</li>
         </ul>
-        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot?start=audit" target="_blank" rel="noopener" data-i18n="tier_cta"></a>
+        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot?start=audit" target="_blank" rel="noopener noreferrer" data-i18n="tier_cta">Заказать тариф →</a>
       </div>
 
       <div class="tier-col tier-col--featured">
         <div class="tier-head">
-          <span class="tier-label" data-i18n="t2_lbl"></span>
-          <span class="tier-time" data-i18n="t2_time"></span>
+          <span class="tier-label" data-i18n="t2_lbl">02 · ПОПУЛЯРНЫЙ</span>
+          <span class="tier-time" data-i18n="t2_time">2–3 дня</span>
         </div>
-        <h3 data-i18n="t2_name"></h3>
+        <h3 data-i18n="t2_name">Полный аудит каталога</h3>
         <div class="tier-price">$250–$550</div>
         <ul>
-          <li data-i18n="t2_p1"></li>
-          <li data-i18n="t2_p2"></li>
-          <li data-i18n="t2_p3"></li>
+          <li data-i18n="t2_p1">Полный обход: 404, редиректы, метатеги, дубли.</li>
+          <li data-i18n="t2_p2">Аудит карточек, фильтров, форм и юр. чистоты.</li>
+          <li data-i18n="t2_p3">Журнальный PDF (6–10 стр.) + дорожная карта правок.</li>
         </ul>
-        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot?start=audit" target="_blank" rel="noopener" data-i18n="tier_cta"></a>
+        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot?start=audit" target="_blank" rel="noopener noreferrer" data-i18n="tier_cta">Заказать тариф →</a>
       </div>
 
       <div class="tier-col">
         <div class="tier-head">
-          <span class="tier-label" data-i18n="t3_lbl"></span>
-          <span class="tier-time" data-i18n="t3_time"></span>
+          <span class="tier-label" data-i18n="t3_lbl">03 · ПОД КЛЮЧ</span>
+          <span class="tier-time" data-i18n="t3_time">1–2 недели</span>
         </div>
-        <h3 data-i18n="t3_name"></h3>
+        <h3 data-i18n="t3_name">Аудит + внедрение</h3>
         <div class="tier-price">$650–$1 300+</div>
         <ul>
-          <li data-i18n="t3_p1"></li>
-          <li data-i18n="t3_p2"></li>
-          <li data-i18n="t3_p3"></li>
+          <li data-i18n="t3_p1">Всё из пакета №2 + ТЗ разработчику или согласованный объём правок (1–2 раунда).</li>
+          <li data-i18n="t3_p2">Анализ поведения и тепловых карт (при наличии установленного счётчика и данных заказчика).</li>
+          <li data-i18n="t3_p3">Повторный прогон краулера и финальная приёмка.</li>
         </ul>
-        <a class="action-link action-link--primary" href="https://t.me/iva7lver" target="_blank" rel="noopener" data-i18n="tier_cta"></a>
+        <a class="action-link action-link--primary" href="https://t.me/iva7lver" target="_blank" rel="noopener noreferrer" data-i18n="tier_cta">Заказать тариф →</a>
       </div>
     </div>
+    <p class="tier-terms" data-i18n="audit_terms">Цены указаны в USD; итоговая сумма внутри диапазона зависит от объёма страниц, числа языков и сложности каталога. Отсчёт срока начинается после получения доступов и материалов. Внешние сервисы и налоги/комиссии оплачиваются отдельно.</p>
   </section>
 
-  <!-- NEW: SEO · GEO · AI SEARCH · MAPS -->
+  <!-- SEO · GEO · AI SEARCH · MAPS -->
   <section id="visibility" class="section">
-    <p class="eyebrow" data-i18n="vis_eyebrow"></p>
-    <h2 data-i18n-html="vis_h2"></h2>
-    <p class="muted" data-i18n="vis_sub"></p>
+    <p class="eyebrow" data-i18n="vis_eyebrow">SEO · GEO · ИИ-ПОИСК · КАРТЫ</p>
+    <h2 data-i18n-html="vis_h2">Вывод бизнеса в <em>поиск, ИИ и карты</em></h2>
+    <p class="muted" data-i18n="vis_sub">Настраиваем техническую базу, структуру и официальные профили компании: индексация, метаданные, микроразметка и оформление карточек карт там, где бизнес работает очно. Фиксируем исходный срез и передаём датированный отчёт без ложных гарантий позиций.</p>
 
     <div class="tier-grid">
       <div class="tier-col">
         <div class="tier-head">
-          <span class="tier-label" data-i18n="v1_lbl"></span>
-          <span class="tier-time" data-i18n="v1_time"></span>
+          <span class="tier-label" data-i18n="v1_lbl">01 · СТАРТ</span>
+          <span class="tier-time" data-i18n="v1_time">2–3 дня</span>
         </div>
-        <h3 data-i18n="v1_name"></h3>
+        <h3 data-i18n="v1_name">Поиск и карты: База</h3>
         <div class="tier-price">$450</div>
         <ul>
-          <li data-i18n="v1_p1"></li>
-          <li data-i18n="v1_p2"></li>
-          <li data-i18n="v1_p3"></li>
+          <li data-i18n="v1_p1">Подключаем и подтверждаем домен в Google Search Console, Яндекс.Вебмастере и Bing Webmaster Tools.</li>
+          <li data-i18n="v1_p2">Оформляем и связываем карточки компании на Google Картах, Яндекс Картах и Apple Maps (при наличии подтверждённого адреса/выезда).</li>
+          <li data-i18n="v1_p3">Наводим порядок в заголовках, контактах, графике и превью ссылки для мессенджеров.</li>
         </ul>
-        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot?start=seo" target="_blank" rel="noopener" data-i18n="tier_cta"></a>
+        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot?start=seo" target="_blank" rel="noopener noreferrer" data-i18n="tier_cta">Заказать тариф →</a>
       </div>
 
       <div class="tier-col tier-col--featured">
         <div class="tier-head">
-          <span class="tier-label" data-i18n="v2_lbl"></span>
-          <span class="tier-time" data-i18n="v2_time"></span>
+          <span class="tier-label" data-i18n="v2_lbl">02 · ПОПУЛЯРНЫЙ</span>
+          <span class="tier-time" data-i18n="v2_time">3–5 дней</span>
         </div>
-        <h3 data-i18n="v2_name"></h3>
+        <h3 data-i18n="v2_name">Видимость в ИИ и ускорение</h3>
         <div class="tier-price">$850</div>
         <ul>
-          <li data-i18n="v2_p1"></li>
-          <li data-i18n="v2_p2"></li>
-          <li data-i18n="v2_p3"></li>
+          <li data-i18n="v2_p1">Делаем контент читаемым без JS, добавляем чистую семантику и Schema.org JSON-LD для поисковиков и ИИ-краулеров.</li>
+          <li data-i18n="v2_p2">Устраняем ошибки индексации, ускоряем тяжёлые страницы и выстраиваем чистую структуру.</li>
+          <li data-i18n="v2_p3">Приводим название, контакты и официальные ссылки (сайт, соцсети, карты) к единой согласованной идентичности.</li>
         </ul>
-        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot?start=seo" target="_blank" rel="noopener" data-i18n="tier_cta"></a>
+        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot?start=seo" target="_blank" rel="noopener noreferrer" data-i18n="tier_cta">Заказать тариф →</a>
       </div>
 
       <div class="tier-col">
         <div class="tier-head">
-          <span class="tier-label" data-i18n="v3_lbl"></span>
-          <span class="tier-time" data-i18n="v3_time"></span>
+          <span class="tier-label" data-i18n="v3_lbl">03 · ПОД КЛЮЧ</span>
+          <span class="tier-time" data-i18n="v3_time">5–7 дней</span>
         </div>
-        <h3 data-i18n="v3_name"></h3>
+        <h3 data-i18n="v3_name">Полный пакет: Поиск + ИИ + Карты</h3>
         <div class="tier-price">$1 250</div>
         <ul>
-          <li data-i18n="v3_p1"></li>
-          <li data-i18n="v3_p2"></li>
-          <li data-i18n="v3_p3"></li>
+          <li data-i18n="v3_p1">Всё из пакетов №1 и №2 + визуальная упаковка подтверждённых карточек (логотип, обложки, студийные фото).</li>
+          <li data-i18n="v3_p2">Настраиваем sitemap, robots.txt и IndexNow для оперативного уведомления поддерживающих поисковиков об обновлениях.</li>
+          <li data-i18n="v3_p3">Передаём датированное досье по подключённым кабинетам, зафиксированный технический срез и план дальнейших работ.</li>
         </ul>
-        <a class="action-link action-link--primary" href="https://t.me/iva7lver" target="_blank" rel="noopener" data-i18n="tier_cta"></a>
+        <a class="action-link action-link--primary" href="https://t.me/iva7lver" target="_blank" rel="noopener noreferrer" data-i18n="tier_cta">Заказать тариф →</a>
       </div>
     </div>
+    <p class="tier-terms" data-i18n="vis_terms">Цены в USD за один домен и основной язык (дополнительные языки и филиалы оцениваются отдельно). Работы включают настройку, техническую проверку и датированный отчёт; индексация, позиции и ответы сторонних платформ/ИИ не гарантируются. Старт срока — после получения доступов.</p>
   </section>
 
   <!-- CASES -->
   <section id="cases" class="section">
-    <p class="eyebrow" data-i18n="cases_eyebrow"></p>
-    <h2 data-i18n-html="cases_h2"></h2>
-    <p class="muted" data-i18n="cases_sub"></p>
+    <p class="eyebrow" data-i18n="cases_eyebrow">КЕЙСЫ · ПРОДАКШЕН</p>
+    <h2 data-i18n-html="cases_h2">Что уже <em>работает</em></h2>
+    <p class="muted" data-i18n="cases_sub">Живые проекты: задача, архитектура, реальные экраны и рабочие ссылки. Нажмите на любое фото для увеличения.</p>
 
     <!-- CASE 1 -->
     <article class="case" id="case-1">
       <div class="case-head">
         <span class="case-num">№1</span>
         <div>
-          <h3 class="case-title" data-i18n="c1_title"></h3>
-          <p class="case-lead" data-i18n="c1_lead"></p>
+          <h3 class="case-title" data-i18n="c1_title">Telegram-ассистент и контент-система IVA</h3>
+          <p class="case-lead" data-i18n="c1_lead">Собственная система: бот принимает заявки на 3 языках, передаёт лиды основателю карточкой на русском, а ИИ-агенты готовят посты с публикацией в 1 клик.</p>
           <div class="tags"><span>Telegram Bot</span><span>Make</span><span>AI Agents</span><span>RU · EN · TR</span></div>
         </div>
       </div>
       <div class="case-cols">
         <div class="case-block">
-          <h4 data-i18n="c1_b1"></h4>
+          <h4 data-i18n="c1_b1">Решения</h4>
           <ul>
-            <li data-i18n="c1_p1"></li>
-            <li data-i18n="c1_p2"></li>
-            <li data-i18n="c1_p3"></li>
+            <li data-i18n="c1_p1">Автоопределение RU / EN / TR и перевод заявки основателю.</li>
+            <li data-i18n="c1_p2">Полная изоляция переписки клиентов от публичного канала.</li>
+            <li data-i18n="c1_p3">Очередь контента на одобрение («Опубликовать» / «Отменить»).</li>
           </ul>
         </div>
         <div class="case-block">
-          <h4 data-i18n="c1_b2"></h4>
+          <h4 data-i18n="c1_b2">Результат</h4>
           <ul>
-            <li data-i18n="c1_r1"></li>
-            <li data-i18n="c1_r2"></li>
+            <li data-i18n="c1_r1">Запущено за одну ночь, работает на бесплатном тарифе Make.</li>
+            <li data-i18n="c1_r2">Обработка до 200–250 ИИ-ответов и ежедневная очередь публикаций по расписанию (внутренний контур IVA).</li>
           </ul>
         </div>
       </div>
       <div class="case-links">
-        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot" target="_blank" rel="noopener">@ivavit_bot →</a>
-        <a class="action-link" href="https://t.me/I_V_A_A_V_I" target="_blank" rel="noopener">I.V.A Channel →</a>
-        <a class="action-link" href="https://t.me/I_V_A_A_V_I/8" target="_blank" rel="noopener">Post →</a>
+        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot" target="_blank" rel="noopener noreferrer"><span class="handle-exact">@ivavit_bot</span> →</a>
+        <a class="action-link" href="https://t.me/I_V_A_A_V_I" target="_blank" rel="noopener noreferrer">I.V.A Channel →</a>
+        <a class="action-link" href="https://t.me/I_V_A_A_V_I/8" target="_blank" rel="noopener noreferrer">Post →</a>
       </div>
       <div class="gallery gallery--slides">
-        <figure><div class="rim-frame" data-lightbox="assets/img/c1_03.jpg" data-lightbox-light="assets/img/c1_03_light.jpg" role="button" tabindex="0"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/c1_03.jpg" alt="Architecture" loading="lazy"><img class="theme-img-light" src="assets/img/c1_03_light.jpg" alt="Architecture" loading="lazy"></span></div></figure>
-        <figure><div class="rim-frame" data-lightbox="assets/img/c1_04.jpg" data-lightbox-light="assets/img/c1_04_light.jpg" role="button" tabindex="0"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/c1_04.jpg" alt="Multilingual" loading="lazy"><img class="theme-img-light" src="assets/img/c1_04_light.jpg" alt="Multilingual" loading="lazy"></span></div></figure>
-        <figure><div class="rim-frame" data-lightbox="assets/img/c1_05.jpg" data-lightbox-light="assets/img/c1_05_light.jpg" role="button" tabindex="0"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/c1_05.jpg" alt="Lead card" loading="lazy"><img class="theme-img-light" src="assets/img/c1_05_light.jpg" alt="Lead card" loading="lazy"></span></div></figure>
-        <figure><div class="rim-frame" data-lightbox="assets/img/c1_06.jpg" data-lightbox-light="assets/img/c1_06_light.jpg" role="button" tabindex="0"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/c1_06.jpg" alt="Approval flow" loading="lazy"><img class="theme-img-light" src="assets/img/c1_06_light.jpg" alt="Approval flow" loading="lazy"></span></div></figure>
+        <figure><div class="rim-frame" data-lightbox="assets/img/c1_03.jpg" data-lightbox-light="assets/img/c1_03_light.jpg" role="button" tabindex="0" aria-label="Увеличить: Architecture"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/c1_03.jpg" alt="Архитектура Telegram-ассистента IVA" loading="lazy"><img class="theme-img-light" src="assets/img/c1_03_light.jpg" alt="Архитектура Telegram-ассистента IVA" loading="lazy"></span></div></figure>
+        <figure><div class="rim-frame" data-lightbox="assets/img/c1_04.jpg" data-lightbox-light="assets/img/c1_04_light.jpg" role="button" tabindex="0" aria-label="Увеличить: Multilingual"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/c1_04.jpg" alt="Мультиязычная обработка RU/EN/TR" loading="lazy"><img class="theme-img-light" src="assets/img/c1_04_light.jpg" alt="Мультиязычная обработка RU/EN/TR" loading="lazy"></span></div></figure>
+        <figure><div class="rim-frame" data-lightbox="assets/img/c1_05.jpg" data-lightbox-light="assets/img/c1_05_light.jpg" role="button" tabindex="0" aria-label="Увеличить: Lead card"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/c1_05.jpg" alt="Карточка заявки основателю" loading="lazy"><img class="theme-img-light" src="assets/img/c1_05_light.jpg" alt="Карточка заявки основателю" loading="lazy"></span></div></figure>
+        <figure><div class="rim-frame" data-lightbox="assets/img/c1_06.jpg" data-lightbox-light="assets/img/c1_06_light.jpg" role="button" tabindex="0" aria-label="Увеличить: Approval flow"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/c1_06.jpg" alt="Очередь одобрения публикаций" loading="lazy"><img class="theme-img-light" src="assets/img/c1_06_light.jpg" alt="Очередь одобрения публикаций" loading="lazy"></span></div></figure>
       </div>
     </article>
 
@@ -246,96 +279,96 @@
         <span class="case-num">№2</span>
         <div>
           <h3 class="case-title">FreelanceMatch — Telegram Mini App</h3>
-          <p class="case-lead" data-i18n="c2_lead"></p>
+          <p class="case-lead" data-i18n="c2_lead">«Тиндер для фриланса» внутри Telegram: свайпы, взаимный интерес, чат, сделка, отзывы с рейтингом и живая лента заказов каждые 3 часа.</p>
           <div class="tags"><span>Telegram Mini App</span><span>React</span><span>Node.js</span><span>Supabase</span></div>
         </div>
       </div>
       <div class="case-cols">
         <div class="case-block">
-          <h4 data-i18n="c2_b1"></h4>
+          <h4 data-i18n="c2_b1">Что исправлено и построено</h4>
           <ul>
-            <li data-i18n="c2_p1"></li>
-            <li data-i18n="c2_p2"></li>
-            <li data-i18n="c2_p3"></li>
+            <li data-i18n="c2_p1">Закрыты критические дыры безопасности и чужие чаты.</li>
+            <li data-i18n="c2_p2">Свой компонент свайпов, уведомления и оплата в USDT / TON.</li>
+            <li data-i18n="c2_p3">Сборщик GitHub Actions обновляет ленту каждые 3 часа.</li>
           </ul>
         </div>
         <div class="case-block">
-          <h4 data-i18n="c2_b2"></h4>
+          <h4 data-i18n="c2_b2">Результат</h4>
           <ul>
-            <li data-i18n="c2_r1"></li>
-            <li data-i18n="c2_r2"></li>
+            <li data-i18n="c2_r1">Запущен рабочий Mini App: @goldbergggbot.</li>
+            <li data-i18n="c2_r2">Публичное демо доступно в браузере без запуска Telegram.</li>
           </ul>
         </div>
       </div>
       <div class="case-links">
-        <a class="action-link action-link--primary" href="https://t.me/goldbergggbot" target="_blank" rel="noopener">@goldbergggbot →</a>
-        <a class="action-link" href="https://7lver10.github.io/freelancematch-demo/" target="_blank" rel="noopener">Browser Demo →</a>
-        <a class="action-link" href="https://t.me/I_V_A_A_V_I/19" target="_blank" rel="noopener">Post →</a>
+        <a class="action-link action-link--primary" href="https://t.me/goldbergggbot" target="_blank" rel="noopener noreferrer"><span class="handle-exact">@goldbergggbot</span> →</a>
+        <a class="action-link" href="https://7lver10.github.io/freelancematch-demo/" target="_blank" rel="noopener noreferrer">Browser Demo →</a>
+        <a class="action-link" href="https://t.me/I_V_A_A_V_I/19" target="_blank" rel="noopener noreferrer">Post →</a>
       </div>
       <div class="gallery gallery--phones">
-        <figure><div class="rim-frame" data-lightbox="assets/img/fm_rol.jpg" data-lightbox-light="assets/img/fm_rol_light.jpg" role="button" tabindex="0"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/fm_rol.jpg" alt="Role selection" loading="lazy"><img class="theme-img-light" src="assets/img/fm_rol_light.jpg" alt="Role selection" loading="lazy"></span></div></figure>
-        <figure><div class="rim-frame" data-lightbox="assets/img/fm_lenta.jpg" data-lightbox-light="assets/img/fm_lenta_light.jpg" role="button" tabindex="0"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/fm_lenta.jpg" alt="Orders feed" loading="lazy"><img class="theme-img-light" src="assets/img/fm_lenta_light.jpg" alt="Orders feed" loading="lazy"></span></div></figure>
-        <figure><div class="rim-frame" data-lightbox="assets/img/fm_sohraneno.jpg" data-lightbox-light="assets/img/fm_sohraneno_light.jpg" role="button" tabindex="0"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/fm_sohraneno.jpg" alt="Saved" loading="lazy"><img class="theme-img-light" src="assets/img/fm_sohraneno_light.jpg" alt="Saved" loading="lazy"></span></div></figure>
-        <figure><div class="rim-frame" data-lightbox="assets/img/fm_otkliki.jpg" data-lightbox-light="assets/img/fm_otkliki_light.jpg" role="button" tabindex="0"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/fm_otkliki.jpg" alt="Applications" loading="lazy"><img class="theme-img-light" src="assets/img/fm_otkliki_light.jpg" alt="Applications" loading="lazy"></span></div></figure>
-        <figure><div class="rim-frame" data-lightbox="assets/img/fm_ocenka.jpg" data-lightbox-light="assets/img/fm_ocenka_light.jpg" role="button" tabindex="0"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/fm_ocenka.jpg" alt="Rating" loading="lazy"><img class="theme-img-light" src="assets/img/fm_ocenka_light.jpg" alt="Rating" loading="lazy"></span></div></figure>
+        <figure><div class="rim-frame" data-lightbox="assets/img/fm_rol.jpg" data-lightbox-light="assets/img/fm_rol_light.jpg" role="button" tabindex="0" aria-label="Увеличить: Role selection"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/fm_rol.jpg" alt="Выбор роли в FreelanceMatch" loading="lazy"><img class="theme-img-light" src="assets/img/fm_rol_light.jpg" alt="Выбор роли в FreelanceMatch" loading="lazy"></span></div></figure>
+        <figure><div class="rim-frame" data-lightbox="assets/img/fm_lenta.jpg" data-lightbox-light="assets/img/fm_lenta_light.jpg" role="button" tabindex="0" aria-label="Увеличить: Orders feed"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/fm_lenta.jpg" alt="Лента заказов FreelanceMatch" loading="lazy"><img class="theme-img-light" src="assets/img/fm_lenta_light.jpg" alt="Лента заказов FreelanceMatch" loading="lazy"></span></div></figure>
+        <figure><div class="rim-frame" data-lightbox="assets/img/fm_sohraneno.jpg" data-lightbox-light="assets/img/fm_sohraneno_light.jpg" role="button" tabindex="0" aria-label="Увеличить: Saved"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/fm_sohraneno.jpg" alt="Сохранённые заказы" loading="lazy"><img class="theme-img-light" src="assets/img/fm_sohraneno_light.jpg" alt="Сохранённые заказы" loading="lazy"></span></div></figure>
+        <figure><div class="rim-frame" data-lightbox="assets/img/fm_otkliki.jpg" data-lightbox-light="assets/img/fm_otkliki_light.jpg" role="button" tabindex="0" aria-label="Увеличить: Applications"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/fm_otkliki.jpg" alt="Отклики и сделки" loading="lazy"><img class="theme-img-light" src="assets/img/fm_otkliki_light.jpg" alt="Отклики и сделки" loading="lazy"></span></div></figure>
+        <figure><div class="rim-frame" data-lightbox="assets/img/fm_ocenka.jpg" data-lightbox-light="assets/img/fm_ocenka_light.jpg" role="button" tabindex="0" aria-label="Увеличить: Rating"><span class="rim-inner"><img class="theme-img-dark" src="assets/img/fm_ocenka.jpg" alt="Отзывы и рейтинг" loading="lazy"><img class="theme-img-light" src="assets/img/fm_ocenka_light.jpg" alt="Отзывы и рейтинг" loading="lazy"></span></div></figure>
       </div>
     </article>
 
-    <!-- CASE 3: PRIMARY = LIVE B2B PLATFORM (https://powermbab2b.vercel.app/) -->
+    <!-- CASE 3: MBA GARAGE B2B PLATFORM -->
     <article class="case" id="case-3">
       <div class="case-head">
         <span class="case-num">№3</span>
         <div>
-          <h3 class="case-title" data-i18n="c3_title"></h3>
-          <p class="case-lead" data-i18n="c3_lead"></p>
-          <div class="tags"><span>B2B Platform</span><span>3D Showroom</span><span>1 096 OEM</span><span>6 Languages</span><span>Dark &amp; Light</span></div>
+          <h3 class="case-title" data-i18n="c3_title">MBA Garage — B2B-платформа автозапчастей OEM</h3>
+          <p class="case-lead" data-i18n="c3_lead">Коммерческая B2B-витрина кузовных автозапчастей OEM для Mercedes-Benz, Audi и BMW (Стамбул): интерактивный 3D-шоурум, каталог более 1 000 OEM-позиций и мобильная визитка-каталог.</p>
+          <div class="tags"><span>B2B Platform</span><span>3D Showroom</span><span>1 000+ OEM</span><span>Multilingual</span><span>Dark &amp; Light</span></div>
         </div>
       </div>
       <div class="case-cols">
         <div class="case-block">
-          <h4 data-i18n="c3_b1"></h4>
+          <h4 data-i18n="c3_b1">Ключевые возможности</h4>
           <ul>
-            <li data-i18n="c3_p1"></li>
-            <li data-i18n="c3_p2"></li>
-            <li data-i18n="c3_p3"></li>
+            <li data-i18n="c3_p1">Интерактивный подбор по 3D-автомобилю, марке, кузову, VIN и OEM-коду с разделением сторон (LH / RH / Центр).</li>
+            <li data-i18n="c3_p2">Прозрачная структура карточек: OEM-артикул, применимость, честный статус проверки наличия и быстрый запрос через WhatsApp.</li>
+            <li data-i18n="c3_p3">Мультиязычный интерфейс, тёмная и светлая темы, мобильная адаптация и фильтрация по зонам кузова.</li>
           </ul>
         </div>
         <div class="case-block">
-          <h4 data-i18n="c3_b2"></h4>
+          <h4 data-i18n="c3_b2">Результат</h4>
           <ul>
-            <li data-i18n="c3_r1"></li>
-            <li data-i18n="c3_r2"></li>
+            <li data-i18n="c3_r1">Публичный каталог более 1 000 OEM-позиций с фильтрацией по марке, кузову и артикулу (наличие подтверждается менеджером).</li>
+            <li data-i18n="c3_r2">Отдельный модуль мобильной визитки-каталога (/katalog) с мгновенным поиском и выгрузкой PDF.</li>
           </ul>
         </div>
       </div>
       <div class="case-links">
-        <a class="action-link action-link--primary" href="https://thembagarage.com/" target="_blank" rel="noopener" data-i18n="c3_l1"></a>
-        <a class="action-link" href="https://thembagarage.com/katalog" target="_blank" rel="noopener" data-i18n="c3_l2"></a>
+        <a class="action-link action-link--primary" href="https://thembagarage.com/" target="_blank" rel="noopener noreferrer" data-i18n="c3_l1">Открыть B2B-площадку →</a>
+        <a class="action-link" href="https://thembagarage.com/katalog" target="_blank" rel="noopener noreferrer" data-i18n="c3_l2">Интерактивная визитка-каталог →</a>
       </div>
       <div class="gallery gallery--wide">
         <figure>
-          <div class="rim-frame" data-lightbox="assets/img/mba_hero_dark.png" data-lightbox-light="assets/img/mba_hero_light.png" role="button" tabindex="0">
+          <div class="rim-frame" data-lightbox="assets/img/mba_hero_dark.png" data-lightbox-light="assets/img/mba_hero_light.png" role="button" tabindex="0" aria-label="Увеличить: MBA Garage Dark Theme">
             <span class="rim-inner">
-              <img class="theme-img-dark" src="assets/img/mba_hero_dark.png" alt="MBA Garage Dark Theme" loading="lazy">
-              <img class="theme-img-light" src="assets/img/mba_hero_light.png" alt="MBA Garage Light Theme" loading="lazy">
+              <img class="theme-img-dark" src="assets/img/mba_hero_dark.png" alt="Главная B2B-площадка и 3D-шоурум MBA Garage" loading="lazy">
+              <img class="theme-img-light" src="assets/img/mba_hero_light.png" alt="Главная B2B-площадка и 3D-шоурум MBA Garage (светлая тема)" loading="lazy">
             </span>
           </div>
-          <figcaption data-i18n="c3_f1"></figcaption>
+          <figcaption data-i18n="c3_f1">Главная B2B-площадка и 3D-шоурум</figcaption>
         </figure>
         <figure>
-          <div class="rim-frame" data-lightbox="assets/img/mba_catalog_light.png" role="button" tabindex="0">
-            <span class="rim-inner"><img src="assets/img/mba_catalog_light.png" alt="MBA Garage Catalog" loading="lazy"></span>
+          <div class="rim-frame" data-lightbox="assets/img/mba_catalog_light.png" role="button" tabindex="0" aria-label="Увеличить: MBA Garage Catalog">
+            <span class="rim-inner"><img src="assets/img/mba_catalog_light.png" alt="Каталог автозапчастей MBA Garage" loading="lazy"></span>
           </div>
-          <figcaption data-i18n="c3_f2"></figcaption>
+          <figcaption data-i18n="c3_f2">Каталог автозапчастей (Light Cream &amp; Mint)</figcaption>
         </figure>
         <figure>
-          <div class="rim-frame" data-lightbox="assets/img/mba_overview_dark.png" data-lightbox-light="assets/img/mba_platform_light.png" role="button" tabindex="0">
+          <div class="rim-frame" data-lightbox="assets/img/mba_overview_dark.png" data-lightbox-light="assets/img/mba_platform_light.png" role="button" tabindex="0" aria-label="Увеличить: MBA Garage Platform Overview">
             <span class="rim-inner">
-              <img class="theme-img-dark" src="assets/img/mba_overview_dark.png" alt="MBA Garage Platform Overview" loading="lazy">
-              <img class="theme-img-light" src="assets/img/mba_platform_light.png" alt="MBA Garage Light Platform" loading="lazy">
+              <img class="theme-img-dark" src="assets/img/mba_overview_dark.png" alt="Обзор платформы MBA Garage" loading="lazy">
+              <img class="theme-img-light" src="assets/img/mba_platform_light.png" alt="Обзор платформы MBA Garage (светлая тема)" loading="lazy">
             </span>
           </div>
-          <figcaption data-i18n="c3_f3"></figcaption>
+          <figcaption data-i18n="c3_f3">Визитка-каталог (бонусный модуль)</figcaption>
         </figure>
       </div>
     </article>
@@ -343,37 +376,86 @@
 
   <!-- SERVICES -->
   <section id="services" class="section">
-    <p class="eyebrow" data-i18n="sv_eyebrow"></p>
-    <h2 data-i18n-html="sv_h2"></h2>
+    <p class="eyebrow" data-i18n="sv_eyebrow">УСЛУГИ</p>
+    <h2 data-i18n-html="sv_h2">Что ещё мы <em>создаём</em></h2>
     <div class="services-grid">
-      <div class="service-item"><h3 data-i18n="sv1_t"></h3><p data-i18n="sv1_p"></p></div>
-      <div class="service-item"><h3 data-i18n="sv2_t"></h3><p data-i18n="sv2_p"></p></div>
-      <div class="service-item"><h3 data-i18n="sv3_t"></h3><p data-i18n="sv3_p"></p></div>
-      <div class="service-item"><h3 data-i18n="sv4_t"></h3><p data-i18n="sv4_p"></p></div>
-      <div class="service-item"><h3 data-i18n="sv5_t"></h3><p data-i18n="sv5_p"></p></div>
-      <div class="service-item"><h3 data-i18n="sv6_t"></h3><p data-i18n="sv6_p"></p></div>
+      <div class="service-item"><h3 data-i18n="sv1_t">Telegram-боты</h3><p data-i18n="sv1_p">Приём заявок, квалификация, ответы на вопросы, передача лидов менеджеру и связь с CRM.</p></div>
+      <div class="service-item"><h3 data-i18n="sv2_t">Telegram Mini Apps</h3><p data-i18n="sv2_p">Магазины, каталоги, запись и кабинеты прямо внутри Telegram без скачивания приложений.</p></div>
+      <div class="service-item"><h3 data-i18n="sv3_t">ИИ-агенты</h3><p data-i18n="sv3_p">Цифровые сотрудники для анализа данных, обработки заявок, отчётов и контроля правил.</p></div>
+      <div class="service-item"><h3 data-i18n="sv4_t">Автоматизация процессов</h3><p data-i18n="sv4_p">Лиды, уведомления, согласования, документы и парсинг таблиц — убираем рутину команды.</p></div>
+      <div class="service-item"><h3 data-i18n="sv5_t">CRM и интеграции</h3><p data-i18n="sv5_p">Сайт → CRM → уведомление менеджеру → оплата → статус заказа → отчёт руководителю.</p></div>
+      <div class="service-item"><h3 data-i18n="sv6_t">B2B-сайты и каталоги</h3><p data-i18n="sv6_p">Витрины, личные кабинеты, ролевые цены, API-ключи и мультиязычные платформы под ключ.</p></div>
     </div>
   </section>
 
   <!-- PROCESS -->
   <section id="process" class="section">
-    <p class="eyebrow" data-i18n="pr_eyebrow"></p>
-    <h2 data-i18n-html="pr_h2"></h2>
+    <p class="eyebrow" data-i18n="pr_eyebrow">КАК РАБОТАЕМ</p>
+    <h2 data-i18n-html="pr_h2">От аудита до <em>запуска системы</em></h2>
     <ol class="process-list">
-      <li><span class="process-idx">01</span><b data-i18n="pr1_t"></b><span data-i18n="pr1_p"></span></li>
-      <li><span class="process-idx">02</span><b data-i18n="pr2_t"></b><span data-i18n="pr2_p"></span></li>
-      <li><span class="process-idx">03</span><b data-i18n="pr3_t"></b><span data-i18n="pr3_p"></span></li>
-      <li><span class="process-idx">04</span><b data-i18n="pr4_t"></b><span data-i18n="pr4_p"></span></li>
-      <li><span class="process-idx">05</span><b data-i18n="pr5_t"></b><span data-i18n="pr5_p"></span></li>
+      <li><span class="process-idx">01</span><b data-i18n="pr1_t">Анализ задачи</b><span data-i18n="pr1_p">Находим узкие места: где теряются заявки, деньги и время команды.</span></li>
+      <li><span class="process-idx">02</span><b data-i18n="pr2_t">Архитектура</b><span data-i18n="pr2_p">Проектируем систему целиком: модули, ИИ, правила безопасности и контроль человека.</span></li>
+      <li><span class="process-idx">03</span><b data-i18n="pr3_t">Разработка</b><span data-i18n="pr3_p">Собираем решение и интегрируем его с вашей базой, CRM и мессенджерами.</span></li>
+      <li><span class="process-idx">04</span><b data-i18n="pr4_t">Живое тестирование</b><span data-i18n="pr4_p">Проверяем каждый экран, кнопку, форму и мобильную версию до релиза.</span></li>
+      <li><span class="process-idx">05</span><b data-i18n="pr5_t">Поддержка и рост</b><span data-i18n="pr5_p">Развиваем систему новыми модулями, агентами и отчётами без ломки основы.</span></li>
     </ol>
   </section>
 
-  <!-- CERTIFICATES (12 REAL ORIGINALS) -->
+  <!-- CERTIFICATES (12 REAL ORIGINALS — PRE-RENDERED FOR NON-JS READABILITY) -->
   <section id="certificates" class="section">
-    <p class="eyebrow" data-i18n="cert_eyebrow"></p>
-    <h2 data-i18n-html="cert_h2"></h2>
-    <p class="muted" data-i18n="cert_sub"></p>
-    <div class="cert-grid" id="certificate-list" aria-live="polite"></div>
+    <p class="eyebrow" data-i18n="cert_eyebrow">СЕРТИФИКАТЫ</p>
+    <h2 data-i18n-html="cert_h2">Подтверждённая <em>квалификация</em></h2>
+    <p class="muted" data-i18n="cert_sub">12 сертификатов о прохождении курсов и практических программ. Нажмите на документ для увеличения или откройте ссылку проверки, где она предусмотрена платформой.</p>
+    <div class="cert-grid" id="certificate-list" aria-live="polite">
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-n8n-lovable-linkedin-lead-scraper.jpg" role="button" tabindex="0" aria-label="n8n &amp; Lovable: LinkedIn Lead Scraper Chatbot"><span class="rim-inner"><img src="assets/img/cert-n8n-lovable-linkedin-lead-scraper.jpg" alt="n8n &amp; Lovable: LinkedIn Lead Scraper Chatbot" width="1280" height="807" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>n8n &amp; Lovable: LinkedIn Lead Scraper Chatbot</h3><p>Build Club · Курс для начинающих · 15 ноября 2026</p><a class="cert-verify" href="https://campus.buildclub.ai/certificate/n8n-lovable-linkedin-lead-scraper-chatbot-fc2ac383-65d8-4e60-a541-b885382db80d" target="_blank" rel="noopener noreferrer">Проверить →</a></div>
+      </article>
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-genai-prompting.jpg" role="button" tabindex="0" aria-label="Introduction to Gen AI and Prompting"><span class="rim-inner"><img src="assets/img/cert-genai-prompting.jpg" alt="Introduction to Gen AI and Prompting" width="1280" height="807" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>Introduction to Gen AI and Prompting</h3><p>Build Club · Курс для начинающих · 15 ноября 2026</p><a class="cert-verify" href="https://campus.buildclub.ai/certificate/prompting-and-gen-ai-101-fundamentals-certification-220fdf3c-adcf-46e9-b72e-76f975d623c9" target="_blank" rel="noopener noreferrer">Проверить →</a></div>
+      </article>
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-n8n-intro-to-workflows.jpg" role="button" tabindex="0" aria-label="n8n: Intro to Workflows"><span class="rim-inner"><img src="assets/img/cert-n8n-intro-to-workflows.jpg" alt="n8n: Intro to Workflows" width="1280" height="807" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>n8n: Intro to Workflows</h3><p>Build Club · Курс для начинающих · 14 ноября 2026</p><a class="cert-verify" href="https://campus.buildclub.ai/certificate/intro-to-workflows-with-n8n-certification-a03e796d-e8d8-4337-a481-d188eeec4cc2" target="_blank" rel="noopener noreferrer">Проверить →</a></div>
+      </article>
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-manus-for-finance.jpg" role="button" tabindex="0" aria-label="Manus for Finance"><span class="rim-inner"><img src="assets/img/cert-manus-for-finance.jpg" alt="Manus for Finance" width="1280" height="807" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>Manus for Finance</h3><p>Manus Academy · при поддержке Build Club · Продвинутый курс · 7 ноября 2026</p><a class="cert-verify" href="https://campus.buildclub.ai/certificate/manus-for-finance-930ece1d-538f-49b3-841f-b9f1ce0bb395" target="_blank" rel="noopener noreferrer">Проверить →</a></div>
+      </article>
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-manus-business-analysts.jpg" role="button" tabindex="0" aria-label="Manus for Business Analysts"><span class="rim-inner"><img src="assets/img/cert-manus-business-analysts.jpg" alt="Manus for Business Analysts" width="1280" height="807" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>Manus for Business Analysts</h3><p>Build Club · Продвинутый курс · 5 ноября 2026</p><a class="cert-verify" href="https://campus.buildclub.ai/certificate/manus-for-business-analysts-ea0d1a92-17fa-4f27-b304-07411b4d030e" target="_blank" rel="noopener noreferrer">Проверить →</a></div>
+      </article>
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-manus-new-features.jpg" role="button" tabindex="0" aria-label="Manus New Features"><span class="rim-inner"><img src="assets/img/cert-manus-new-features.jpg" alt="Manus New Features" width="1280" height="807" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>Manus New Features</h3><p>Build Club · Продвинутый курс · 4 ноября 2026</p><a class="cert-verify" href="https://campus.buildclub.ai/certificate/manus-new-features-fda1298b-50af-428a-ba9a-c4defe6897c9" target="_blank" rel="noopener noreferrer">Проверить →</a></div>
+      </article>
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-manus-advanced.jpg" role="button" tabindex="0" aria-label="Manus Advanced"><span class="rim-inner"><img src="assets/img/cert-manus-advanced.jpg" alt="Manus Advanced" width="1280" height="807" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>Manus Advanced</h3><p>Build Club · Продвинутый курс · 2 ноября 2026</p><a class="cert-verify" href="https://7lver10.github.io/iva-portfolio/manus-advanced/" target="_blank" rel="noopener noreferrer">Проверить →</a></div>
+      </article>
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-manus-intermediate.jpg" role="button" tabindex="0" aria-label="Manus Intermediate"><span class="rim-inner"><img src="assets/img/cert-manus-intermediate.jpg" alt="Manus Intermediate" width="1280" height="807" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>Manus Intermediate</h3><p>Build Club · Курс среднего уровня · 1 ноября 2026</p></div>
+      </article>
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-manus-fundamentals.jpg" role="button" tabindex="0" aria-label="Manus Fundamentals"><span class="rim-inner"><img src="assets/img/cert-manus-fundamentals.jpg" alt="Manus Fundamentals" width="1280" height="807" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>Manus Fundamentals</h3><p>Manus Academy · при поддержке Build Club · Курс для начинающих · 29 октября 2026</p></div>
+      </article>
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-agora-business-automation.png" role="button" tabindex="0" aria-label="Business Automation and AI Agent Development"><span class="rim-inner"><img src="assets/img/cert-agora-business-automation.png" alt="Business Automation and AI Agent Development" width="1653" height="1362" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>Business Automation and AI Agent Development</h3><p>A-GORA Academy · Семинар: 6 занятий · 4 задания · 22 июня 2026</p></div>
+      </article>
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-ai-smart-kitchen.jpg" role="button" tabindex="0" aria-label="Build your own AI powered smart kitchen + recipe assistant"><span class="rim-inner"><img src="assets/img/cert-ai-smart-kitchen.jpg" alt="Build your own AI powered smart kitchen + recipe assistant" width="1280" height="807" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>Build your own AI powered smart kitchen + recipe assistant</h3><p>Build Club · Курс среднего уровня · 14 ноября 2026</p></div>
+      </article>
+      <article class="cert-card">
+        <div class="rim-frame" data-lightbox="assets/img/cert-ai-financial-advisor.jpg" role="button" tabindex="0" aria-label="Build a Personalised AI Financial Advisor"><span class="rim-inner"><img src="assets/img/cert-ai-financial-advisor.jpg" alt="Build a Personalised AI Financial Advisor" width="1280" height="807" loading="lazy"></span></div>
+        <div class="cert-meta"><h3>Build a Personalised AI Financial Advisor</h3><p>Build Club · Курс для начинающих · 13 ноября 2026</p></div>
+      </article>
+    </div>
   </section>
 
   <!-- FINAL CTA -->
@@ -385,11 +467,11 @@
           <img class="logo-light" src="assets/img/logo_light_180.png" alt="IVA" width="96" height="96">
         </span>
       </div>
-      <h2 data-i18n-html="cta_h2"></h2>
-      <p class="muted" data-i18n="cta_p"></p>
+      <h2 data-i18n-html="cta_h2">Такая же система — <em>под ваш бизнес</em></h2>
+      <p class="muted" data-i18n="cta_p">Начните с экспресс-аудита: покажем, где теряются клиенты и как автоматизировать рутину.</p>
       <div class="hero-actions">
-        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot?start=audit" target="_blank" rel="noopener" data-i18n="btn_audit"></a>
-        <a class="action-link" href="https://t.me/iva7lver" target="_blank" rel="noopener" data-i18n="btn_write"></a>
+        <a class="action-link action-link--primary" href="https://t.me/ivavit_bot?start=audit" target="_blank" rel="noopener noreferrer" data-i18n="btn_audit">Заказать аудит →</a>
+        <a class="action-link" href="https://t.me/iva7lver" target="_blank" rel="noopener noreferrer" data-i18n-html="btn_write">Написать <span class="handle-exact">@iva7lver</span></a>
       </div>
     </div>
   </section>
@@ -398,18 +480,22 @@
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <span>© 2026 IVA · AI Engineering &amp; Automation</span>
-    <span><a href="https://t.me/iva7lver" target="_blank" rel="noopener">@iva7lver</a> · <a href="https://t.me/I_V_A_A_V_I" target="_blank" rel="noopener">t.me/I_V_A_A_V_I</a></span>
+    <span>© 2026–2027 IVA · AI Engineering &amp; Automation</span>
+    <span>
+      <a href="/privacy" data-i18n="foot_privacy">Приватность</a> ·
+      <a href="https://t.me/iva7lver" target="_blank" rel="noopener noreferrer"><span class="handle-exact">@iva7lver</span></a> ·
+      <a href="https://t.me/I_V_A_A_V_I" target="_blank" rel="noopener noreferrer"><span class="handle-exact">t.me/I_V_A_A_V_I</span></a>
+    </span>
   </div>
 </footer>
 
-<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true">
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Просмотр изображения">
   <button type="button" class="lightbox-close" id="lbClose">Закрыть ×</button>
   <img id="lbImg" src="" alt="">
 </div>
 
-<script src="certificates.js"></script>
-<script src="app.js?v=20270102a"></script>
+<script src="certificates.js?v=20270102b"></script>
+<script src="app.js?v=20270102b"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 </body>

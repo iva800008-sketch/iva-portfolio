@@ -1,0 +1,4 @@
+Contact: https://t.me/iva7lver
+Preferred-Languages: ru, en, tr
+Canonical: https://ivalab.app/.well-known/security.txt
+Expires: 2028-01-02T00:00:00.000Z
